@@ -1,0 +1,125 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    background-color: #edf2f7;
+    font-family: Arial, sans-serif;
+    color: #333;
+}
+
+.app {
+    max-width: 750px;
+    margin: 30px auto;
+    padding: 15px;
+}
+
+header {
+    background-color: #345b82;
+    color: white;
+    text-align: center;
+    padding: 25px;
+    border-radius: 8px;
+    margin-bottom: 20px;
+}
+
+header h1 {
+    font-size: 28px;
+    margin: 0 0 10px;
+}
+
+header p {
+    margin: 0;
+}
+
+.section {
+    background-color: white;
+    padding: 20px;
+    margin-bottom: 20px;
+    border: 1px solid #d5dce5;
+    border-radius: 8px;
+}
+
+.section h2 {
+    color: #345b82;
+    font-size: 22px;
+    margin-top: 0;
+    margin-bottom: 15px;
+}
+
+.count {
+    font-size: 22px;
+    font-weight: bold;
+}
+
+.main-button {
+    background-color: #345b82;
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+.main-button:hover {
+    background-color: #254461;
+}
+
+.filter-controls {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 10px;
+    margin-bottom: 15px;
+}
+
+.filter-controls label {
+    margin: 0;
+}
+
+.filter-controls input {
+    flex: 1;
+    min-width: 150px;
+    padding: 9px;
+    border: 1px solid #aaa;
+    border-radius: 5px;
+}
+
+.result-count {
+    color: #555;
+    font-size: 14px;
+}
+
+.produce-list {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+.produce-list li {
+    display: flex;
+    justify-content: space-between;
+    background-color: #f5f7fa;
+    padding: 12px;
+    margin-bottom: 6px;
+    border-radius: 4px;
+}
+
+.item-type {
+    color: #526b83;
+    font-size: 13px;
+}
+
+button:focus-visible,
+input:focus-visible,
+a:focus-visible {
+    outline: 3px solid #345b82;
+    outline-offset: 2px;
+}
+
+footer {
+    text-align: center;
+    color: #666;
+    font-size: 13px;
+}
